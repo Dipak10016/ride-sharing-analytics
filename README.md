@@ -293,9 +293,8 @@ streamlit run app.py
 
 ## 👤 Author
 
-**Your Name**  
+** Dipak Ghadge **  
 Data Analyst | Python · SQL · Streamlit  
-[LinkedIn](https://linkedin.com) · [GitHub](https://github.com) · [Portfolio](https://yoursite.com)
 
 ---
 
